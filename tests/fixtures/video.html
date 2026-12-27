@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hero video lifecycle test fixture</title>
+    <style>
+      body { margin: 0; background: white; }
+      .hero-video-layer { position: relative; height: 100vh; }
+      .hero-video { width: 100%; height: 80vh; object-fit: cover; }
+      .hero-video-controls { padding: 12px; }
+      button { min-height: 44px; }
+      .fixture-spacer { height: 300vh; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <div class="fixture-spacer" aria-hidden="true"></div>
+    <script type="module" src="./video.tsx"></script>
+  </body>
+</html>

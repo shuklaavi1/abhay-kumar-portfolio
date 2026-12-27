@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+test-results/
+playwright-report/
+tmp/
+.DS_Store
+*.log
+/IMAGES/
+MASTER.md
+references/
+docs/screenshots/
+docs/CONTENT-REVIEW.md
+docs/*.json
